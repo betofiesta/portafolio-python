@@ -9,5 +9,13 @@ programacion en python.
 - Mejorar mis habilidades en python.
 - Construir un portafolio profesional.
 
+## Tecnologías
+- Python
+- Git
+- GitHub
+
+## Estado del proyecto
+
+En desarrollo.
 ## Autor
 Bernardo
