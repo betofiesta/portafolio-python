@@ -4,3 +4,6 @@ def saludar():
 
 def despedir():
 	print("Hasta luego")
+
+def presentar():
+	print("Estoy construyendo mi portafolio Python")
