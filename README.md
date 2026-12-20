@@ -16,6 +16,8 @@ programacion en python.
 
 ## Estado del proyecto
 
-En desarrollo.
+En desarrollo
+
+
 ## Autor
 Bernardo
