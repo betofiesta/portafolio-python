@@ -4,3 +4,6 @@ def saludar():
 
 def despedir():
 	print("Hasta luego")
+
+def sumar(a,b):
+	return a+b
