@@ -21,3 +21,5 @@ En desarrollo
 
 ## Autor
 Bernardo
+
+Proyecto de aprendizaje de Git y Python.
