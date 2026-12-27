@@ -1,0 +1,3 @@
+Suma: 210
+Cantidad: 6
+Media: 35.0

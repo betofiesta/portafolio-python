@@ -1,25 +1,34 @@
 # Portafolio Python
 
-Este respositorio contiene mis primeros ejercicios de
-programacion en python.
+## Descripción
 
-## Objetivos
-- Aprender Git.
-- Aprender GitHub.
-- Mejorar mis habilidades en python.
-- Construir un portafolio profesional.
+Este repositorio contiene mis primeros proyectos y ejercicios de programación en Python.
 
 ## Tecnologías
-- Python
-- Git
-- GitHub
 
-## Estado del proyecto
+| Herramienta | Función |
+|---|---|
+| Python | Lenguaje de programación |
+| Git | Control de versiones |
+| NumPy | Cálculo numérico |
 
-En desarrollo
+## Objetivos
 
+1. Aprender programación.
+2. Desarrollar habilidades de análisis de datos.
+3. Construir un portafolio técnico.
 
 ## Autor
-Bernardo
 
-Proyecto de aprendizaje de Git y Python.
+Estudiante de Física.
+
+## Ejemplo de código
+
+```python
+def sumar(a, b):
+    return a + b
+```
+
+## Repositorio
+
+[Visitar GitHub](https://github.com/betofiesta/portafolio-python)

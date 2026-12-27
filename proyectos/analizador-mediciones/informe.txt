@@ -1,0 +1,6 @@
+INFORME DE MEDICIONES
+====================
+Cantidad: 6
+Media: 13.0
+Mínimo: 11.8
+Máximo: 14.1
